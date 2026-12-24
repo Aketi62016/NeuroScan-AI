@@ -1,0 +1,6 @@
+{
+  "name": "NeuroScan AI",
+  "description": "AI-powered brain MRI slice triage, explainable visualization, structured summarization, LLM-as-a-Judge evaluation, and radiologist human-in-the-loop decision support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
